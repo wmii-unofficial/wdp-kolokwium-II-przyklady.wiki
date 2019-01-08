@@ -1,1 +1,1 @@
-Welcome to the wdp-kolokwium-II-przyklady wiki!
+Strzałeczka, interesuje Cię pewnie coś tu ->
